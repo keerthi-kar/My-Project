@@ -93,7 +93,7 @@ button:hover {
             rgba(13, 5, 30, 0.35),
             rgba(13, 5, 30, 0.65)
         ),
-        url("./images/welcome-bg.jpg");
+        url("./welcome-bg.jpg");
 
     background-size: cover;
     background-position: center;
