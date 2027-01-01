@@ -1,0 +1,450 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #10051f;
+    color: white;
+    overflow-x: hidden;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #16082d, #32104b, #10051f);
+}
+
+.screen.active {
+    display: flex;
+}
+
+.content {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #ffb6d9;
+    margin: 15px 0;
+}
+
+.small-heading {
+    color: #e9a3d0;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hint {
+    color: #e3cce8;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #e84393, #a855f7);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(232, 67, 147, 0.3);
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 8px 25px rgba(232, 67, 147, 0.5);
+}
+
+
+/* PAGE 1 */
+
+#welcomeScreen {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #130721;
+}
+
+
+#welcomeScreen {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    isolation: isolate;
+
+    background-image:
+        linear-gradient(
+            rgba(13, 5, 30, 0.35),
+            rgba(13, 5, 30, 0.65)
+        ),
+        url("./images/welcome-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.welcome-content {
+    width: 100%;
+    padding: 35px 15px;
+    position: relative;
+}
+
+.welcome-content h1 {
+    font-size: 75px;
+}
+
+.welcome-text {
+    color: #f4d9ed;
+    margin: 15px 0 30px;
+    font-size: 15px;
+}
+
+
+/* PAGE 2 */
+
+.crystal-button {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin: 35px auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #ff9ed0, #a832a9, #49136c);
+    border: 4px solid rgba(255, 210, 240, 0.8);
+    box-shadow:
+        0 0 30px #e84393,
+        0 0 70px rgba(168, 85, 247, 0.7),
+        inset 0 0 35px rgba(255, 255, 255, 0.3);
+    animation: heartbeat 1s infinite;
+}
+
+.giant-heart {
+    font-size: 130px;
+    color: #ffb3d9;
+    text-shadow:
+        0 0 15px #fff,
+        0 0 30px #ff3ca6,
+        0 0 55px #e84393;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.result {
+    color: #ffb6d9;
+    font-size: 18px;
+    font-weight: 500;
+    max-width: 600px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+
+/* PAGE 3 */
+
+
+/* PAGE 3 */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 35px auto 15px;
+}
+
+.fortune-card {
+    width: 180px;
+    height: 235px;
+    perspective: 1000px;
+    -webkit-perspective: 1000px;
+    cursor: pointer;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    -webkit-transition: -webkit-transform 0.8s;
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+}
+
+.fortune-card.flipped .card-inner {
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border: 2px solid #e9a3d0;
+    box-shadow: 0 5px 20px rgba(232, 67, 147, 0.3);
+}
+
+.card-front {
+    background: #4b1b65;
+    transform: rotateY(0deg);
+    -webkit-transform: rotateY(0deg);
+}
+
+.card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-front span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px 5px;
+    background: rgba(20, 5, 35, 0.85);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.card-back {
+    background: linear-gradient(145deg, #8f267d, #39134f);
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    text-align: center;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.card-back::-webkit-scrollbar {
+    display: none;
+}
+
+.card-back img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 8px;
+    flex-shrink: 0;
+}
+
+.card-back h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 25px;
+    color: #ffc0df;
+    margin-bottom: 8px;
+    flex-shrink: 0;
+}
+
+.card-back p {
+    font-size: 11px;
+    line-height: 1.5;
+    color: white;
+    overflow-wrap: anywhere;
+    width: 100%;
+}
+
+
+/* MOBILE CARD FIX */
+
+@media (max-width: 600px) {
+
+    .cards-container {
+        gap: 15px;
+        padding: 0 5px;
+    }
+
+    .fortune-card {
+        width: 145px;
+        height: 250px;
+    }
+
+    .card-back {
+        padding: 9px;
+    }
+
+    .card-back img {
+        width: 45px;
+        height: 45px;
+        margin-bottom: 5px;
+    }
+
+    .card-back h2 {
+        font-size: 23px;
+        margin-bottom: 6px;
+    }
+
+    .card-back p {
+        font-size: 10px;
+        line-height: 1.45;
+    }
+
+    .card-front span {
+        font-size: 11px;
+    }
+}
+
+
+
+/* PAGE 4 */
+
+.final-content {
+    max-width: 700px;
+}
+
+.final-photo-container {
+    width: 220px;
+    height: 220px;
+    margin: 25px auto;
+    padding: 7px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff8ac4, #a855f7);
+    box-shadow: 0 0 30px rgba(232, 67, 147, 0.5);
+}
+
+.final-photo {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.love-letter {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 182, 217, 0.4);
+    border-radius: 18px;
+    padding: 30px;
+    margin: 20px auto 30px;
+    line-height: 1.9;
+    color: #f7dff0;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.2);
+}
+
+.love-letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    color: #ffb6d9;
+    margin-bottom: 15px;
+}
+
+.love-letter p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: right;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .welcome-content h1 {
+        font-size: 52px;
+    }
+
+    .crystal-button {
+        width: 250px;
+        height: 250px;
+    }
+
+    .giant-heart {
+        font-size: 135px;
+    }
+
+    .fortune-card {
+        width: 135px;
+        height: 190px;
+    }
+
+    .cards-container {
+        gap: 15px;
+    }
+
+    .love-letter {
+        padding: 20px;
+    }
+
+    .final-photo-container {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+.final-love {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    color: #ff8ac4;
+    margin: 15px 0 25px;
+    text-shadow:
+        0 0 10px #ff69b4,
+        0 0 25px #ff1493,
+        0 0 40px #ff69b4;
+    animation: loveGlow 2s infinite alternate;
+}
+
+@keyframes loveGlow {
+    from {
+        transform: scale(1);
+        text-shadow: 0 0 10px #ff69b4;
+    }
+
+    to {
+        transform: scale(1.08);
+        text-shadow: 0 0 25px #ff1493,
+                     0 0 45px #ff69b4;
+    }
+}
+
+@media (max-width: 600px) {
+    .final-love {
+        font-size: 48px;
+    }
+}

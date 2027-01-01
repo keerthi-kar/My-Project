@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Fortune Teller ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <audio id="loveSong" src="images/him - i.mp3"></audio>
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="screen active" id="welcomeScreen">
+        <div class="welcome-content">
+            <p class="small-heading">A LITTLE MAGIC FOR YOU</p>
+            <h1>Little World of Us</h1>
+            <p class="welcome-text">
+                A magical journey filled with my love for you.
+            </p>
+            <button id="startBtn">Open Your Surprise ♡</button>
+        </div>
+    </section>
+
+
+    <!-- PAGE 2: CRYSTAL HEART -->
+    <section class="screen" id="crystalScreen">
+        <div class="content">
+            <p class="small-heading">A MOMENT TO REMEMBER</p>
+            <h1>Look Into My Heart</h1>
+
+            <button class="crystal-button" id="crystalBtn">
+                <span class="giant-heart">♥</span>
+            </button>
+
+            <p class="hint" id="crystalHint">
+               Tap the heart to reveal your surprise
+            </p>
+
+            <p class="result" id="crystalResult"></p>
+
+            <button id="cardsBtn" class="next-btn" hidden>
+               Continue Our Story →
+            </button>
+        </div>
+    </section>
+
+
+    <!-- PAGE 3: FORTUNE CARDS -->
+   
+<section class="screen" id="cardsScreen">
+    <div class="content">
+
+        <p class="small-heading">THREE LITTLE SECRETS</p>
+        <h1>Choose Your Love Cards</h1>
+        <p class="hint">Tap each card to reveal a secret message.</p>
+
+        <div class="cards-container">
+
+            <!-- CARD 1 -->
+            <div class="fortune-card" data-card="0">
+                <div class="card-inner">
+
+                    <div class="card-front">
+                        <img src="images/love.jpg" alt="Love memory">
+                        <span>My Love ❤️</span>
+                    </div>
+
+                    <div class="card-back">
+                        <img src="images/romance.jpg" alt="Love">
+                        <h2>My Happiness</h2>
+                        <p id="message0"></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="fortune-card" data-card="1">
+                <div class="card-inner">
+
+                    <div class="card-front">
+                        <img src="images/love.jpg" alt="Romantic memory">
+                        <span>My World 💗</span>
+                    </div>
+
+                    <div class="card-back">
+                        <img src="images/loves.jpg" alt="Love">
+                        <h2>My World</h2>
+                        <p id="message1"></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="fortune-card" data-card="2">
+                <div class="card-inner">
+
+                    <div class="card-front">
+                        <img src="images/love.jpg" alt="Forever memory">
+                        <span>Forever ✨💗</span>
+                    </div>
+
+                    <div class="card-back">
+                        <img src="images/wedding.jpg" alt="Forever love">
+                        <h2>My Forever</h2>
+                        <p id="message2"></p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CARD COUNT -->
+        <p class="hint" id="cardCount">
+            0 / 3 cards discovered
+        </p>
+
+        <!-- NEXT PAGE BUTTON -->
+        <button id="surpriseBtn" class="next-btn" hidden>
+            Open Your Surprise 💌
+        </button>
+
+    </div>
+</section>
+
+
+
+    <!-- PAGE 4: FINAL SURPRISE -->
+   
+<section class="screen" id="surpriseScreen">
+    <div class="content final-content">
+
+        <p class="small-heading">A MESSAGE FROM MY HEART</p>
+
+        <h1>Our Forever Begins Here ❤️</h1>
+        <h1 class="final-love">I LOVE YOU </h1>
+
+        <div class="final-photo-container">
+            <img src="images/final.jpg"
+                 alt="Our special memory"
+                 class="final-photo">
+        </div>
+
+        <div class="love-letter">
+
+            <h2>Dear Love</h2>
+
+            <p>
+                Every beautiful dream of mine has you in it. I may not know what tomorrow holds, but I know one thing — I want you in every chapter of my life.
+            </p>
+
+            <p>
+               I want to laugh with you, grow with you, fight over silly things, make up with hugs, and create countless beautiful memories.
+            </p>
+
+            <p>
+              One day, I dream of standing beside you, holding your hand, and promising to stay together through every season of life.
+            </p>
+
+           
+            <h2>I don't just want a love story with you.
+                I want a lifetime with you. ❤️</h2>
+
+            <h2 class="signature">Forever Yours...</h2>
+
+        </div>
+
+        <button id="replayBtn">Experience Again ♡</button>
+
+    </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
